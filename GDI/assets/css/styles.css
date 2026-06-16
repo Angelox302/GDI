@@ -1,0 +1,213 @@
+/* =============================================
+   VARIABLES
+============================================= */
+:root {
+    --litoral-yellow:   #F8C013;
+    --litoral-dark:     #373636;
+    --litoral-purple:   #5B5599;
+    --litoral-red:      #DB351E;
+    --litoral-blue:     #1C3E7E;
+    --litoral-green:    #4A693F;
+    --litoral-light:    #F8F9FA;
+    --litoral-purple-dark: #3D3870;
+}
+
+/* =============================================
+   BASE (NO ROMPER BOOTSTRAP)
+============================================= */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--litoral-light);
+}
+
+/* =============================================
+   LOGIN
+============================================= */
+.login-body {
+    background: linear-gradient(135deg, var(--litoral-dark), var(--litoral-purple));
+    min-height: 100vh;
+}
+
+.login-card {
+    border-radius: 20px;
+    border: none;
+}
+
+/* =============================================
+   BOTONES
+============================================= */
+.btn-litoral {
+    background-color: var(--litoral-purple);
+    color: white;
+    border-radius: 10px;
+}
+
+.btn-litoral:hover {
+    background-color: var(--litoral-purple-dark);
+}
+
+/* =============================================
+   SIDEBAR (FIX REAL)
+============================================= */
+.sidebar {
+    width: 260px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: linear-gradient(180deg, var(--litoral-dark), var(--litoral-purple-dark));
+    padding-top: 20px;
+}
+
+/* links */
+.sidebar .nav-link {
+    color: rgba(255,255,255,0.7);
+    padding: 10px 20px;
+    display: block;
+}
+
+.sidebar .nav-link:hover {
+    background: rgba(255,255,255,0.1);
+    color: var(--litoral-yellow);
+}
+
+/* =============================================
+   CONTENIDO (CLAVE)
+============================================= */
+.main-content {
+    margin-left: 260px;
+    padding: 20px;
+}
+
+/* =============================================
+   TOPBAR
+============================================= */
+.topbar {
+    background: white;
+    padding: 10px;
+    border-bottom: 2px solid var(--litoral-yellow);
+    margin-bottom: 20px;
+}
+
+/* =============================================
+   TARJETAS (NO TOCAR .card GLOBAL)
+============================================= */
+.stat-card {
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* colores */
+.stat-purple { background: var(--litoral-purple); }
+.stat-yellow { background: var(--litoral-yellow); color: black; }
+.stat-blue   { background: var(--litoral-blue); }
+.stat-green  { background: var(--litoral-green); }
+
+/* =============================================
+   TABLAS
+============================================= */
+.table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table thead {
+    background: var(--litoral-purple);
+    color: white;
+}
+
+/* =============================================
+   DASHBOARD - WELCOME BANNER
+============================================= */
+.welcome-banner {
+    background: linear-gradient(135deg, var(--litoral-purple), var(--litoral-purple-dark));
+    color: white;
+    border-radius: 16px;
+    padding: 24px 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(91,85,153,0.3);
+}
+
+.welcome-banner h4 { color: white; }
+
+.role-badge {
+    background: rgba(255,255,255,0.2);
+    color: white;
+    font-size: 0.75rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+/* =============================================
+   DASHBOARD - STAT CARDS MEJORADAS
+============================================= */
+.stat-card {
+    padding: 22px 24px;
+    border-radius: 16px;
+    color: white;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.18);
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    opacity: 0.85;
+    margin-bottom: 4px;
+}
+
+.stat-number {
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.stat-icon {
+    font-size: 2.5rem;
+    opacity: 0.25;
+}
+
+.stat-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+}
+
+.stat-link:hover { color: white; text-decoration: underline; }
+
+/* colores */
+.stat-purple { background: linear-gradient(135deg, var(--litoral-purple), var(--litoral-purple-dark)); }
+.stat-yellow { background: linear-gradient(135deg, #e6a800, #F8C013); color: #1a1a1a; }
+.stat-yellow .stat-label,
+.stat-yellow .stat-link { color: rgba(0,0,0,0.7); }
+.stat-yellow .stat-link:hover { color: #000; }
+.stat-blue   { background: linear-gradient(135deg, #163268, var(--litoral-blue)); }
+.stat-green  { background: linear-gradient(135deg, #374f2f, var(--litoral-green)); }
+.stat-red    { background: linear-gradient(135deg, #a0200f, var(--litoral-red)); }
+
+/* =============================================
+   DASHBOARD - TABLA CARD
+============================================= */
+.card-header {
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.text-purple { color: var(--litoral-purple); }
